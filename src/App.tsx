@@ -4,6 +4,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import FloatingButtons from './components/FloatingButtons';
 import ChatBot from './components/ChatBot';
+import ForgotPassword from "./pages/ForgotPassword";
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -44,6 +45,7 @@ function App() {
             {/* Auth Routes - No Header/Footer */}
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
 
             {/* All other routes with Header and Footer */}
             <Route
@@ -53,6 +55,7 @@ function App() {
                   <Header />
                   <main className="flex-1">
                     <Routes>
+                   
                       <Route path="/" element={<Home />} />
                       <Route path="/about" element={<About />} />
                       <Route path="/courses" element={<Courses />} />
@@ -92,3 +95,6 @@ function App() {
 }
 
 export default App;
+
+
+
